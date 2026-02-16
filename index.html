@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Le Collectionneur</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <span>📞 Tel : (+33) 07 53 23 71 21</span>
+    <div class="socials">
+      <a href="#" aria-label="Facebook">
+        <img src="SVG/facebook-svgrepo-com (3).svg" alt="Facebook" width="24" height="24">
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <img src="SVG/linkedin-round-svgrepo-com (1).svg" alt="LinkedIn" width="24" height="24">
+      </a>
+      <a href="#" aria-label="Instagram">
+        <img src="SVG/instagram-f-svgrepo-com.svg" alt="Instagram" width="24" height="24">
+      </a>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <!-- Menu Burger -->
+    <button class="burger-menu" aria-label="Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <h1 class="logo">Le Collectionneur</h1>
+    <ul>
+      <li><a href="#">Savoir faire</a> </li>
+      <li><a href="#">Savoir faire</a></li>
+      <li><a href="#">A propos</a></li>
+      <li><a href="#">Lieux</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button class="btn-outline">PRENDRE RDV</button>
+  </header>
+
+  <!-- Overlay Menu -->
+  <div class="menu-overlay">
+    <nav class="menu-overlay-content">
+      <ul>
+        <li><a href="#">Savoir faire</a></li>
+        <li><a href="#">A propos</a></li>
+        <li><a href="#">Lieux</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <button class="btn-outline">PRENDRE RDV</button>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text animate">
+      <h2>Diversifiez votre<br>patrimoine avec des<br>voitures d'exception.</h2>
+      <button class="btn-outline">PRENDRE RDV</button>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="collection">
+    <div class="collection-header animate">
+      <div>
+        <h3>Collection</h3>
+        <p>Une collection de classique intemporelle</p>
+      </div>
+      <a href="#">Découvrez tout le garage →</a>
+    </div>
+
+    <div class="cards">
+      <article class="card animate">
+        <img src="Images/Renault.png">
+        <h4>Renault Viva Grand Sport ACX2</h4>
+        <span>1936</span>
+      </article>
+
+      <article class="card animate">
+        <img src="Images/Porsche.png">
+        <h4>Porsche 911</h4>
+        <span>1992</span>
+      </article>
+
+      <article class="card animate">
+        <img src="Images/Austin.png">
+        <h4>Austin Healey 3000 MK2 BJ7</h4>
+        <span>1963</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL + NEWSLETTER -->
+  <section class="trust">
+    <div class="testimonial animate">
+      <h3>On vous croit sur parole</h3>
+      <div class="testimonial-slider">
+
+        <div class="testi-card active">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua.
+          </p>
+          <div class="author">
+            <img src="Images/Ellipse 1.png" alt="">
+            <div>
+              <strong>Lucas Dupuy</strong><br>
+              <span>Avis Google</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <p>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.
+          </p>
+          <div class="author">
+            <img src="Images/Ellipse 2.png" alt="">
+            <div>
+              <strong>Claire Martin</strong><br>
+              <span>Avis Google</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <p>
+            Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.
+          </p>
+          <div class="author">
+            <img src="Images/Ellipse 3.png" alt="">
+            <div>
+              <strong>Jean Dupont</strong><br>
+              <span>Avis Google</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <form class="newsletter animate">
+      <h3>Newsletter</h3>
+      <div class="newsletter-fields">
+        <input type="text" placeholder="Prénom">
+        <input type="email" placeholder="E-mail">
+      </div>
+
+      <label class="newsletter-consent">
+        <input type="checkbox">
+        <span>En cochant cette case, j'accepte de m'abonner à la newsletter</span>
+      </label>
+      <button>ENVOYER</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4 class="logo">Le Collectionneur</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <input type="email" placeholder="Votre email*">
+      </div>
+      <div class="lien-rapide">
+        <div>
+          <h4>Liens rapides</h4>
+          <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Appointment</li>
+            <li>Services</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Nos services</h4>
+          <ul>
+            <li>Lorem</li>
+            <li>Lorem</li>
+            <li>Lorem</li>
+            <li>Lorem</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Nous suivre</h4>
+          <ul>
+            <li>Facebook</li>
+            <li>Twitter</li>
+            <li>LinkedIn</li>
+            <li>Instagram</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="copyright">
+      <div>
+        Le Collectionneur by Isaac KIBINDA
+      </div>
+      <div>
+        © 2026. Tous droits réservés
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
